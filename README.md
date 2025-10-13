@@ -11,8 +11,8 @@
 - Git (но репозитории приватные, sorry)
 
 ## 📫 Контакты
+- Email: [contact@astreel.net](mailto:contact@astreel.net) (приоритет)
 - Telegram: [@Astreel](https://t.me/Astreel_bot)
-- Email: [contact@astreel.net](mailto:contact@astreel.net)
 - Сайт: [astreel.net](https://astreel.net/)
 
 *Пиши, если есть интересные задачи.*
