@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Добро пожаловать!
 
-<!--
-**AstreelX/AstreelX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я — **Astreel**.  
+**Web разработчик** с фокусом на коммерческие проекты.  
+Работаю с **Python, JS, React** и backend-штуками.  
 
-Here are some ideas to get you started:
+## 🛠️ Что умею
+- Python / FastAPI
+- JavaScript / TypeScript / React / Node.js
+- PostgreSQL / Docker
+- Git (но репозитории приватные, sorry)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Контакты
+- Telegram: [@AstreelX](https://t.me/Astreel_bot)
+- Email: [contact@astreel.net](mailto:contact@astreel.net)
+- Сайт: [astreel.net](https://astreel.net/)
+
+*Пиши, если есть интересные задачи.*
