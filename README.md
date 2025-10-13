@@ -11,7 +11,7 @@
 - Git (но репозитории приватные, sorry)
 
 ## 📫 Контакты
-- Telegram: [@AstreelX](https://t.me/Astreel_bot)
+- Telegram: [@Astreel](https://t.me/Astreel_bot)
 - Email: [contact@astreel.net](mailto:contact@astreel.net)
 - Сайт: [astreel.net](https://astreel.net/)
 
