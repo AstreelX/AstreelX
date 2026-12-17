@@ -1,65 +1,27 @@
-# 👋 Astreel
+# Astreel
 
-**🇬🇧 English** | [🇷🇺 Русский](#-русский)
+English · [Русский](README.ru.md)
 
-Full-stack / backend developer. I build async backends and native Windows and Android clients, with a strong focus on network protocols and infrastructure.
+Software engineer focused on distributed, network-heavy systems — from async Python backends and Linux/Kubernetes infrastructure to native desktop and mobile clients.
 
-Currently tech lead at an organization building **AstNet** — a fast and secure traffic routing service.
-> Within the organization's repos I work as a contributor and handle releases (the repos belong to the organization, not to me personally).
+Most of my work revolves around building products end to end: designing clean APIs and event-driven backends, keeping traffic routing resilient under load, wiring up proper observability, and shipping native Windows and Android clients that integrate cleanly with the OS.
 
-## 🛠️ Stack
+Among current projects, I contribute to **AstNet** — working on backend, infrastructure, and client components.
 
-**Backend**
-- Python: FastAPI, async SQLAlchemy + migrations, asyncpg, aiogram (Telegram bots)
-- JWT auth, API design
+## Technical Overview
 
-**Clients**
-- Windows: native development in .NET (C#)
-- Android: native development in Kotlin
+| Domain | Focus | Stack |
+| :--- | :--- | :--- |
+| **Backend** | Async APIs, auth & licensing, Telegram bots, service design | Python, FastAPI, async SQLAlchemy, Alembic, asyncpg, aiogram |
+| **Data & Messaging** | Relational storage, caching, queues & event streaming | PostgreSQL, Redis, Kafka |
+| **Native Clients** | Desktop and mobile apps with OS & network integration | .NET / C# (Windows), Kotlin (Android) |
+| **Web** | Product frontends, dashboards & internal admin panels | React, TypeScript, JavaScript, Tailwind CSS |
+| **Infrastructure** | Container orchestration, routing, load balancing & failover | Linux, Docker, Kubernetes, Nginx |
+| **Observability** | Metrics, log aggregation, dashboards & alerting | Grafana, Prometheus, Loki, Alertmanager |
 
-**Infrastructure & Networking**
-- Docker, nginx, Linux/VPS administration
-- Network protocol design, load balancing, resilience/failover
+## Contact
 
-**Data**
-- PostgreSQL
+- **Email:** [contact@astreel.net](mailto:contact@astreel.net) *(preferred)*
+- **Website:** [astreel.net](https://astreel.net)
 
-## 📫 Contact
-
-- Email: [contact@astreel.net](mailto:contact@astreel.net) (preferred)
-- Website: [astreel.net](https://astreel.net/)
-
-*Reach out if you have interesting projects.*
-
----
-
-## 🇷🇺 Русский
-
-Full-stack / backend разработчик. Пишу асинхронные бэкенды и нативные клиенты под Windows и Android, разбираюсь в сетевых протоколах и инфраструктуре.
-
-Сейчас — техлид в организации, которая делает **AstNet** — быстрый и безопасный сервис для маршрутизации трафика.
-> В самих репозиториях организации я контрибьютор и отвечаю за релизы (репозитории принадлежат организации, не мне лично).
-
-## 🛠️ Стек
-
-**Backend**
-- Python: FastAPI, async SQLAlchemy + миграции, asyncpg, aiogram (Telegram-боты)
-- JWT-аутентификация, проектирование API
-
-**Клиенты**
-- Windows: нативная разработка на .NET (C#)
-- Android: нативная разработка на Kotlin
-
-**Инфраструктура и сети**
-- Docker, nginx, администрирование Linux/VPS
-- Проектирование сетевых протоколов, балансировка нагрузки, отказоустойчивость
-
-**Данные**
-- PostgreSQL
-
-## 📫 Контакты
-
-- Email: [contact@astreel.net](mailto:contact@astreel.net) (приоритет)
-- Сайт: [astreel.net](https://astreel.net/)
-
-*Пиши, если есть интересные задачи.*
+*Open to interesting engineering projects and collaborations.*
